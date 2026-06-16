@@ -1,0 +1,37 @@
+{
+  "short_name": "CrossAlign",
+  "name": "CrossAlign Puzzler Game",
+  "icons": [
+    {
+      "src": "images/icon1.png",
+      "type": "image/png",
+      "sizes": "192x192"
+    },
+    {
+      "src": "images/icon2.png",
+      "type": "image/png",
+      "sizes": "512x512"
+    }
+  ],
+  "start_url": "/",
+  "background_color": "#121212",
+  "theme_color": "#d4af37",
+  "display": "standalone",
+  "orientation": "portrait",
+  "screenshots": [
+    {
+      "src": "images/screenshot1.png",
+      "type": "image/png",
+      "sizes": "1080x1920",
+      "form_factor": "narrow",
+      "label": "CrossAlign Puzzler Gameplay - Mobile View"
+    },
+    {
+      "src": "images/screenshot2.png",
+      "type": "image/png",
+      "sizes": "1920x1080",
+      "form_factor": "wide",
+      "label": "CrossAlign Puzzler Gameplay - Desktop View"
+    }
+  ]
+}
